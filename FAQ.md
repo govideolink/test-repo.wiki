@@ -1,5 +1,3 @@
-# ❓ FAQ
-
 ### Do I need a Videolink account to record a video?
 No. Anyone can record without signing up — the bot generates a temporary secure session.
 
