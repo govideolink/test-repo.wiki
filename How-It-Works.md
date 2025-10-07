@@ -1,5 +1,3 @@
-# 🧩 How Videolink Integration Works
-
 When you install Videolink from the GitHub Marketplace, a bot is automatically added to your repository.
 
 ## 🧠 Step-by-step
