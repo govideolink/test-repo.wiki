@@ -25,7 +25,7 @@ Your video appears in the issue thread with a secure link so collaborators can w
 ---
 
 ## 🚀 Get Started
-1. Install from the [GitHub Marketplace](https://github.com/marketplace/videolink).  
+1. Install from the [GitHub Marketplace](https://github.com/apps/govideolink-com/installations/new).  
 2. Open or create an issue.  
 3. Record your explanation.  
 4. Watch the magic happen ✨  
