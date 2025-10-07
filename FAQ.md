@@ -12,5 +12,6 @@ All videos are hosted securely on Google Cloud (GCP) servers.
 ### Does it support private repos?
 Yes. Videos linked in private repositories are only accessible to repo collaborators.
 
-### Can I delete a video?
-Yes. Repository admins can remove video links or request deletion anytime at [support@govideolink.com](mailto:support@govideolink.com).
+### Where can I learn more?
+For tutorials on recording, sharing, and using Videolink inside GitHub, visit the  
+👉 [Videolink Help Center](https://help.agendalink.com/hc/en-us/sections/42906382880531-Videolink-Tutorial)
