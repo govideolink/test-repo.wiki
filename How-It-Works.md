@@ -21,4 +21,4 @@ When you install Videolink from the GitHub Marketplace, a bot is automatically a
 **Bonus Use Case:**  
 Send a “Request a Video” link to get visual feedback from contributors or users when a bug report isn’t clear.
 
-👉 [Install Videolink on GitHub Marketplace](https://github.com/marketplace/videolink)
+👉 [Install Videolink on GitHub Marketplace](https://github.com/apps/govideolink-com/installations/new)
