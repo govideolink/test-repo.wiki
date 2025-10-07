@@ -1,5 +1,3 @@
-# 🚀 Installation Guide
-
 Follow these steps to install Videolink in your GitHub repository.
 
 1. Go to the [Videolink GitHub Marketplace page](https://github.com/apps/govideolink-com/installations/new).  
