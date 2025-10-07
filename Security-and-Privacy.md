@@ -1,5 +1,3 @@
-# 🔒 Security & Privacy
-
 Videolink is built on **Google Cloud Platform (GCP)** and uses enterprise-grade security for all data.
 
 ## Encryption
